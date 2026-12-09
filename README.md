@@ -1,14 +1,15 @@
 # Antonio Miglio – NVIDIA Certification Study Guides
 
-![Guides](https://img.shields.io/badge/Guides-1-76B900?style=flat-square)
-![Questions](https://img.shields.io/badge/Practice_Questions-75-76B900?style=flat-square)
-![Pages](https://img.shields.io/badge/Total_Pages-31-lightgrey?style=flat-square)
+![Guides](https://img.shields.io/badge/Guides-2-76B900?style=flat-square)
+![Questions](https://img.shields.io/badge/Practice_Questions-150-76B900?style=flat-square)
+![Pages](https://img.shields.io/badge/Total_Pages-62-lightgrey?style=flat-square)
 ![License](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio_Miglio-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-miglio/)
 
 Free, original study guides by **Antonio Miglio** for the NVIDIA certifications on AI infrastructure, written while preparing for them:
 
 - [**NVIDIA-Certified Associate – AI Infrastructure and Operations (NCA-AIIO)**](./NCA-AIIO)
+- [**NVIDIA-Certified Associate – Generative AI LLMs (NCA-GENL)**](./NCA-GENL)
 
 More guides will follow. The companion series for Anthropic's Claude certifications is here: [claude-certifications-study-guides-2026](https://github.com/AntonioMiglio/claude-certifications-study-guides-2026).
 
@@ -21,6 +22,7 @@ Each guide follows the same structure: domain concepts, a compact principles rev
 | Certification | Level | Domains | Questions | Pages | Guide |
 |---|---|---|---|---|---|
 | **NCA-AIIO** | Associate | 3 | 75 | 31 | [Open →](./NCA-AIIO) |
+| **NCA-GENL** | Associate | 5 | 75 | 31 | [Open →](./NCA-GENL) |
 
 In every guide, answer positions and option lengths are balanced: the correct answer can't be guessed from its letter or from being the longest option.
 
