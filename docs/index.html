@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonio Miglio – NVIDIA Certification Study Guides (NCA-AIIO, NCA-GENL)</title>
+<meta name="description" content="Free study guides by Antonio Miglio for the NVIDIA-Certified Associate exams: AI Infrastructure and Operations (NCA-AIIO) and Generative AI LLMs (NCA-GENL). 150 original practice questions with explained answers.">
+<meta name="author" content="Antonio Miglio">
+<meta name="keywords" content="NVIDIA certification, NVIDIA-Certified Associate, NCA-AIIO, NCA-GENL, AI Infrastructure and Operations, Generative AI LLMs, study guide, mock exam, practice questions, Antonio Miglio">
+<link rel="canonical" href="https://antoniomiglio.github.io/nvidia-certifications-study-guides-2026/">
+<!-- GOOGLE_SITE_VERIFICATION -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Antonio Miglio – NVIDIA Certification Study Guides">
+<meta property="og:description" content="Free study guides for the NVIDIA-Certified Associate exams NCA-AIIO and NCA-GENL. 150 original practice questions with explained answers.">
+<meta property="og:url" content="https://antoniomiglio.github.io/nvidia-certifications-study-guides-2026/">
+<meta property="og:image" content="https://antoniomiglio.github.io/nvidia-certifications-study-guides-2026/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#antonio",
+      "name": "Antonio Miglio",
+      "jobTitle": "AI & Enterprise Architect",
+      "address": {"@type": "PostalAddress", "addressLocality": "Milan", "addressCountry": "IT"},
+      "sameAs": ["https://www.linkedin.com/in/antonio-miglio/", "https://github.com/AntonioMiglio"]
+    },
+    {
+      "@type": "ItemList",
+      "name": "NVIDIA Certification Study Guides",
+      "author": {"@id": "#antonio"},
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "LearningResource", "name": "NVIDIA-Certified Associate – AI Infrastructure and Operations (NCA-AIIO) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/tree/main/NCA-AIIO"}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "LearningResource", "name": "NVIDIA-Certified Associate – Generative AI LLMs (NCA-GENL) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/tree/main/NCA-GENL"}}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Are these real NVIDIA certification exam questions?", "acceptedAnswer": {"@type": "Answer", "text": "No. Exam content is confidential. Every question is original, written from each exam's public blueprint and NVIDIA's public documentation."}},
+        {"@type": "Question", "name": "Are the study guides free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both PDF guides are free to download and are licensed under CC BY 4.0."}},
+        {"@type": "Question", "name": "Are these guides official NVIDIA material?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are independent study material written by Antonio Miglio and are not affiliated with or endorsed by NVIDIA."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { --dark:#111a0a; --dark-d:#0a1005; --green:#76B900; --green-l:#e9f5d6; --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --bg:#f7f7f9; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  a { color:#4a7a00; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { background:var(--dark); color:#fff; padding:56px 0 64px; }
+  .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:13px; color:var(--green); margin:0 0 10px; font-weight:700; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.12; margin:0 0 16px; letter-spacing:-.01em; }
+  .lead { font-size:18px; max-width:640px; color:#d7e6c4; margin:0 0 28px; }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin:0; padding:0; list-style:none; }
+  .stats li { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:10px 16px; font-size:14px; }
+  .stats b { display:block; font-size:22px; color:#fff; }
+  .cta { display:inline-block; margin-top:28px; background:var(--green); color:var(--dark); text-decoration:none; font-weight:700; padding:12px 22px; border-radius:10px; box-shadow:4px 4px 0 var(--dark-d); }
+  main { padding:48px 0 24px; }
+  h2 { font-size:26px; margin:40px 0 16px; color:var(--dark); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; }
+  .tag { align-self:flex-start; font-size:12px; font-weight:700; letter-spacing:.08em; padding:3px 10px; border-radius:20px; margin-bottom:10px; background:var(--green-l); color:#3d6400; }
+  .card h3 { margin:0 0 4px; font-size:19px; line-height:1.3; }
+  .code { font-family:ui-monospace,Menlo,Consolas,monospace; color:var(--muted); font-size:14px; margin:0 0 12px; }
+  .meta { font-size:14px; color:var(--muted); margin:0 0 14px; }
+  .card p.desc { font-size:15px; margin:0 0 18px; flex:1; }
+  .links { display:flex; gap:14px; font-size:15px; font-weight:600; }
+  .inside li { margin-bottom:8px; }
+  .faq details { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-bottom:10px; }
+  .faq summary { font-weight:700; cursor:pointer; }
+  .author { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; margin-top:40px; }
+  footer { color:var(--muted); font-size:13px; padding:28px 0 40px; text-align:center; }
+  @media (max-width:600px) { header { padding:40px 0 48px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Free study guides · NVIDIA certifications</p>
+    <h1>Antonio Miglio – NVIDIA Certification Study Guides</h1>
+    <p class="lead">Original, free study guides for the NVIDIA-Certified Associate exams on AI infrastructure and generative AI — NCA-AIIO and NCA-GENL.</p>
+    <ul class="stats">
+      <li><b>2</b>certifications</li>
+      <li><b>150</b>practice questions</li>
+      <li><b>62</b>pages</li>
+      <li><b>CC BY 4.0</b>free to share</li>
+    </ul>
+    <a class="cta" href="https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026">View on GitHub →</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>The guides</h2>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">ASSOCIATE</span>
+      <h3>NVIDIA-Certified Associate – AI Infrastructure and Operations</h3>
+      <p class="code">NCA-AIIO</p>
+      <p class="meta">3 domains · 75 questions · 31 pages</p>
+      <p class="desc">AI and GPU fundamentals, the NVIDIA software stack, scale-up and scale-out networking, power and cooling, cluster management, monitoring and GPU sharing.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/raw/main/NCA-AIIO/NVIDIA-Certified%20Associate%20-%20AI%20Infrastructure%20and%20Operations%20Study%20Guide%20%28NCA-AIIO%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/tree/main/NCA-AIIO">Details</a></div>
+    </article>
+    <article class="card">
+      <span class="tag">ASSOCIATE</span>
+      <h3>NVIDIA-Certified Associate – Generative AI LLMs</h3>
+      <p class="code">NCA-GENL</p>
+      <p class="meta">5 domains · 75 questions · 31 pages</p>
+      <p class="desc">Transformers and LLM fundamentals, fine-tuning and RAG, inference with Triton and NIM, evaluation, GPU data science with RAPIDS and trustworthy AI.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/raw/main/NCA-GENL/NVIDIA-Certified%20Associate%20-%20Generative%20AI%20LLMs%20Study%20Guide%20%28NCA-GENL%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/tree/main/NCA-GENL">Details</a></div>
+    </article>
+  </div>
+
+  <h2>What every guide contains</h2>
+  <ul class="inside">
+    <li><b>Foundations</b> — key concepts for each domain, with the official blueprint weights.</li>
+    <li><b>Compact guide</b> — 20 principles to review right before the exam.</li>
+    <li><b>Mock exam</b> — original questions in the same proportions as the real blueprint, plus bonus questions.</li>
+    <li><b>Answers and explanations</b> — why the right answer is right and why the others don't hold up. Answer letters and option lengths are balanced, so nothing can be guessed from the layout.</li>
+  </ul>
+
+  <h2>FAQ</h2>
+  <div class="faq">
+    <details><summary>Are these real NVIDIA certification exam questions?</summary><p>No. Exam content is confidential. Every question is original, written from each exam's public blueprint and NVIDIA's public documentation.</p></details>
+    <details><summary>Are the study guides free?</summary><p>Yes. Both PDF guides are free to download and licensed under <a href="https://github.com/AntonioMiglio/nvidia-certifications-study-guides-2026/blob/main/LICENSE">CC BY 4.0</a>: share and adapt them, crediting Antonio Miglio.</p></details>
+    <details><summary>Are these guides official NVIDIA material?</summary><p>No. They are independent study material written by Antonio Miglio and are not affiliated with or endorsed by NVIDIA.</p></details>
+  </div>
+
+  <section class="author">
+    <h2 style="margin-top:0">About the author</h2>
+    <p><b>Antonio Miglio</b> is an AI &amp; Enterprise Architect based in Milan, working with insurance and banking clients on AI strategy, AI governance and cloud architecture. He wrote these guides while preparing for the NVIDIA exams, and also authored the <a href="https://antoniomiglio.github.io/claude-certifications-study-guides-2026/">Claude Certification Study Guides</a>.</p>
+    <p><a href="https://www.linkedin.com/in/antonio-miglio/">Connect on LinkedIn</a> · <a href="https://github.com/AntonioMiglio">GitHub</a></p>
+  </section>
+</main>
+<footer>© 2026 Antonio Miglio · NVIDIA Certification Study Guides · Licensed CC BY 4.0 · Not affiliated with NVIDIA</footer>
+</body>
+</html>
