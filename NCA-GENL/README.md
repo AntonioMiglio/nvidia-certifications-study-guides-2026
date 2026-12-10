@@ -1,32 +1,40 @@
-# NCA-GENL – NVIDIA-Certified Associate: Generative AI LLMs
+# NVIDIA-Certified Associate – Generative AI LLMs (NCA-GENL) — Study Guide
 
-**Study guide by Antonio Miglio** · 31 pages · 75 original questions (60 core + 15 bonus)
+![Exam](https://img.shields.io/badge/Exam-NCA--GENL-76B900?style=flat-square)
+![Level](https://img.shields.io/badge/Level-Associate-2E74B5?style=flat-square)
+![Questions](https://img.shields.io/badge/Practice_Questions-75-4ade80?style=flat-square)
+![Pages](https://img.shields.io/badge/Pages-31-lightgrey?style=flat-square)
 
-📄 [**Download the PDF**](./NVIDIA-Certified%20Associate%20-%20Generative%20AI%20LLMs%20Study%20Guide%20(NCA-GENL).pdf)
+Complete, original study guide for NVIDIA's **NVIDIA-Certified Associate – Generative AI LLMs** exam — written while preparing for it.
 
-## The exam
+> Answer positions and option lengths are balanced, so the right answer can't be guessed from its letter or its length.
 
-| | |
-|---|---|
-| Questions | 50–60 multiple choice |
-| Duration | 60 minutes |
-| Delivery | Online, remotely proctored |
-| Language | English |
-| Validity | 2 years |
-| Prerequisite | Basic understanding of generative AI and LLMs |
+📥 **[Download the PDF](./NVIDIA-Certified%20Associate%20-%20Generative%20AI%20LLMs%20Study%20Guide%20(NCA-GENL).pdf)**
 
-Details from the [official certification page](https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/); check it for current price and changes.
+---
 
-## Blueprint and coverage in this guide
+## Exam at a Glance
 
-| # | Domain | Exam weight | Core questions |
+| Domain | Topic | Weight | Core questions in this guide |
 |---|---|---|---|
 | 1 | Core Machine Learning and AI Knowledge | 30% | 18 |
 | 2 | Software Development | 24% | 14 |
 | 3 | Experimentation | 22% | 13 |
 | 4 | Data Analysis and Visualization | 14% | 9 |
 | 5 | Trustworthy AI | 10% | 6 |
-| | Bonus – extended topics | – | 15 |
+
+**Format:** 50–60 multiple-choice questions · 60 minutes · online, remotely proctored · English · valid 2 years
+
+Details from the [official certification page](https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/); check it for current price and changes.
+
+---
+
+## What's Inside (31 pages)
+
+- **Part 1 — Foundations:** key concepts for each of the 5 domains, with official weights
+- **Part 2 — Compact Guide:** 20 principles to remember, quick to review before the exam
+- **Part 3 — Mock Exam:** 75 original questions (60 core, in blueprint proportions, + 15 bonus)
+- **Part 4 — Answers and Explanations:** full reasoning for every correct answer, and why the others don't hold up
 
 ## What it covers
 
@@ -36,4 +44,12 @@ Details from the [official certification page](https://www.nvidia.com/en-us/lear
 - **Data Analysis and Visualization**: preprocessing, cuDF and cudf.pandas, Dask, cuML, cuGraph, XGBoost on multiple GPUs, augmentation, class imbalance, visualisation.
 - **Trustworthy AI**: hallucination, bias, NeMo Guardrails, privacy, prompt injection, model cards and human oversight.
 
-Not affiliated with or endorsed by NVIDIA. Questions are original and do not come from the exam.
+---
+
+## Important — Confidentiality & Originality
+
+These are original practice questions, written from the exam's public blueprint and NVIDIA's public documentation — not real exam content. The real exam is confidential. Written by me, reviewed with the help of Claude. Unofficial and independent: not affiliated with or endorsed by NVIDIA.
+
+---
+
+Built by [Antonio Miglio](https://it.linkedin.com/in/antonio-miglio) · Part of the NVIDIA certification series → [see the main repo](..)
