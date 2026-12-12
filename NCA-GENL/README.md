@@ -9,7 +9,7 @@ Complete, original study guide for NVIDIA's **NVIDIA-Certified Associate – Gen
 
 > Answer positions and option lengths are balanced, so the right answer can't be guessed from its letter or its length.
 
-📥 **[Download the PDF](./NVIDIA-Certified%20Associate%20-%20Generative%20AI%20LLMs%20Study%20Guide%20(NCA-GENL).pdf)**
+📥 **[Download the PDF](./NVIDIA-Certified%20Associate%20-%20Generative%20AI%20LLMs%20Study%20Guide%20(NCA-GENL).pdf)** · 🌐 [Guide page on antoniomiglio.com](https://antoniomiglio.com/en/certificazioni/nca-genl/)
 
 ---
 
