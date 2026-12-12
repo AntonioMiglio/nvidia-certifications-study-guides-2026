@@ -13,6 +13,8 @@ Free, original study guides by **Antonio Miglio** for the NVIDIA-Certified Assoc
 
 🌐 **Website:** [antoniomiglio.github.io/nvidia-certifications-study-guides-2026](https://antoniomiglio.github.io/nvidia-certifications-study-guides-2026/)
 
+📚 **All guides, with a page per certification:** [antoniomiglio.com/en/certificazioni/nvidia](https://antoniomiglio.com/en/certificazioni/nvidia/) · [versione italiana](https://antoniomiglio.com/certificazioni/nvidia/)
+
 Each guide follows the same structure: domain concepts, a compact principles review, an original mock exam, and fully explained answers. The companion series for Anthropic's Claude certifications is here: [claude-certifications-study-guides-2026](https://github.com/AntonioMiglio/claude-certifications-study-guides-2026).
 
 ---
