@@ -1,14 +1,15 @@
 # Antonio Miglio – NVIDIA Certification Study Guides
 
-![Certifications](https://img.shields.io/badge/Certifications-2-76B900?style=flat-square)
-![Questions](https://img.shields.io/badge/Practice_Questions-150-4ade80?style=flat-square)
-![Pages](https://img.shields.io/badge/Total_Pages-62-lightgrey?style=flat-square)
+![Certifications](https://img.shields.io/badge/Certifications-3-76B900?style=flat-square)
+![Questions](https://img.shields.io/badge/Practice_Questions-225-4ade80?style=flat-square)
+![Pages](https://img.shields.io/badge/Total_Pages-100-lightgrey?style=flat-square)
 ![License](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio_Miglio-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://it.linkedin.com/in/antonio-miglio)
 
-Free, original study guides by **Antonio Miglio** for the NVIDIA-Certified Associate exams on AI infrastructure and generative AI — written while preparing for them:
+Free, original study guides by **Antonio Miglio** for the NVIDIA-Certified Associate exams on AI infrastructure, power and cooling, and generative AI — written while preparing for them:
 
 - [**NVIDIA-Certified Associate – AI Infrastructure and Operations (NCA-AIIO)**](./NCA-AIIO)
+- [**NVIDIA-Certified Associate – AI Power and Cooling (NCA-APC)**](./NCA-APC)
 - [**NVIDIA-Certified Associate – Generative AI LLMs (NCA-GENL)**](./NCA-GENL)
 
 🌐 **Website:** [antoniomiglio.github.io/nvidia-certifications-study-guides-2026](https://antoniomiglio.github.io/nvidia-certifications-study-guides-2026/)
@@ -24,6 +25,7 @@ Each guide follows the same structure: domain concepts, a compact principles rev
 | Certification | Level | Domains | Questions | Pages | Guide |
 |---|---|---|---|---|---|
 | **NCA-AIIO** | Associate | 3 | 75 | 31 | [Open →](./NCA-AIIO) |
+| **NCA-APC** | Associate | 6 | 75 | 38 | [Open →](./NCA-APC) |
 | **NCA-GENL** | Associate | 5 | 75 | 31 | [Open →](./NCA-GENL) |
 
 In every guide, answer positions and option lengths are balanced: the correct answer can't be guessed from its letter or from being the longest option.
@@ -57,7 +59,7 @@ These guides are licensed under [CC BY 4.0](./LICENSE): you're free to share and
 
 ## Author
 
-**Antonio Miglio** — AI & Enterprise Architect, author of the NVIDIA Certification Study Guides (NCA-AIIO, NCA-GENL) and the Claude Certification Study Guides
+**Antonio Miglio** — AI & Enterprise Architect, author of the NVIDIA Certification Study Guides (NCA-AIIO, NCA-APC, NCA-GENL) and the Claude Certification Study Guides
 
 🔗 [Connect with me on LinkedIn](https://it.linkedin.com/in/antonio-miglio) — feedback, corrections and suggestions on the guides are welcome.
 
